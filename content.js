@@ -207,9 +207,7 @@ window.GE_CONTEUDO = {
     /* vídeos da edição, na ordem em que aparecem. "letreiro" é o texto sobre a capa (as capas dos episódios já trazem o texto na imagem) e "altura" é a posição dele, em % */
     videosTitulo: "Vídeos oficiais",
     videos: [
-      { nome: "Chamada", video: "img/video/chapada-chamada.mp4", capa: "img/video/chapada-chamada.webp", link: "https://www.instagram.com/reel/DeAfdnZq-kS/", tempo: "0:44" },
       { nome: "Teaser", letreiro: "teaser", altura: 20, video: "img/video/chapada-teaser.mp4", capa: "img/video/chapada-teaser.webp", link: "https://www.instagram.com/reel/DeHcVYGujZi/", tempo: "1:41" },
-      { nome: "A turma", letreiro: "a turma", altura: 74, video: "img/video/chapada-turma.mp4", capa: "img/video/chapada-turma.webp", link: "https://www.instagram.com/reel/DeKlEIcul6a/", tempo: "0:58" },
       { nome: "Episódio 1", video: "img/video/chapada-ep1.mp4", capa: "img/video/chapada-ep1.webp", link: "https://www.instagram.com/reel/DeMhzgYO3Jt/", tempo: "4:10" },
       { nome: "Episódio 2", video: "img/video/chapada-ep2.mp4", capa: "img/video/chapada-ep2.webp", link: "https://www.instagram.com/reel/DeR4Lc6xUy0/", tempo: "6:11" },
       { nome: "Episódio 3", video: "img/video/chapada-ep3.mp4", capa: "img/video/chapada-ep3.webp", link: "https://www.instagram.com/reel/DeXDIG_u_0Q/", tempo: "8:54" }
